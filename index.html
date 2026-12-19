@@ -8,7 +8,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/sanning-vocational-school/assets/index-BYOzjtd-.js"></script>
+    <script>
+      (function () {
+        var redirect = sessionStorage.getItem('spa_redirect');
+        if (redirect) {
+          sessionStorage.removeItem('spa_redirect');
+          history.replaceState(null, '', '/sanning-vocational-school' + redirect);
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/sanning-vocational-school/assets/index-BibPxrMg.js"></script>
     <link rel="stylesheet" crossorigin href="/sanning-vocational-school/assets/index-sYeSU0_r.css">
   </head>
   <body>

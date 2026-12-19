@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <title>枝江三宁职业技术学校</title>
+    <script>
+      (function () {
+        var base = '/sanning-vocational-school';
+        var path = window.location.pathname;
+        var search = window.location.search || '';
+        var hash = window.location.hash || '';
+        if (path.indexOf(base) === 0) {
+          var sub = path.slice(base.length);
+          sessionStorage.setItem('spa_redirect', sub + search + hash);
+          window.location.replace(base + '/');
+        }
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
